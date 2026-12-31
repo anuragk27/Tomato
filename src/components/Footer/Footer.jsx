@@ -8,8 +8,7 @@ const Footer = () => {
         <div className="footer-content">
             <div className="footer-content-left">
                 <img src={assets.logo} alt="" />
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquam, 
-                    magnam! Pariatur, quis? Ipsum omnis sint autem, 
+                <p>Craving something delicious? Tomato makes it easy to discover your favourite meals and enjoy great food delivered right to your doorstep. 
                 </p>
                 <div className="footer-social-icons">
                     <img src={assets.facebook_icon} alt="" />
