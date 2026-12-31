@@ -28,13 +28,13 @@ const Footer = () => {
             <div className="footer-content-right">
                 <h2>GET IN TOUCH</h2>
                 <ul>
-                    <li>+1-234-567-8901</li>
-                    <li>contact@tomato.com</li>
+                    <li>+91 999-999-9999</li>
+                    <li>anuragk.c11@gmail.com</li>
                 </ul>
             </div>
         </div>
         <hr />
-        <p className="footer-copyright">Copyright 2024 &copy; Tomato.com - All Right Reserved.</p>
+        <p className="footer-copyright">Copyright 2024 &copy; Anurag - All Right Reserved.</p>
     </div>
   )
 }
