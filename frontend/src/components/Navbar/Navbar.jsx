@@ -12,7 +12,8 @@ const Navbar = ({setShowLogin}) => {
 
   return (
     <div className='navbar'>
-      <Link to='/' ><img src={assets.logo} alt="logo" className='logo' /></Link>
+      {/* <Link to='/' ><img src={assets.logo} alt="logo" className='logo' /></Link> */}
+      <a href='#' >Food Express</a>
       <ul className="navbar-menu">
         <Link to='/' onClick={()=>setMenu("home")} className={menu==="home"?"active":""}>Home</Link>
         <a href='#explore-menu' onClick={()=>setMenu("menu")} className={menu==="menu"?"active":""}>Menu</a>
